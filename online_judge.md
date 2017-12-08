@@ -1,18 +1,18 @@
-/etc/nginx/sites-enabled下面：
+/etc/nginx/sites-enabled下面online.page：
 
 ```
 upstream judgeonline { 
-	server 127.0.0.1:8081;
+	server 127.0.0.1:xxx;
 }
 
 upstream vjudge {
-	server 127.0.0.1:8082;
+	server 127.0.0.1:xxx;
 }
 
 server {
 	listen 80;
-	server_name 	    acm.sdibt.edu.cn;
-	root 	            /home/web/www/JudgeOnline;
+	server_name 	    acm.xxx.xxx.xxx;
+	root 	            /var/www/html/JudgeOnline;
 	index 		    index.htm index.html index.php;
 
 	proxy_http_version  1.1;
