@@ -1,3 +1,4 @@
+```
 user www-data;
 worker_processes 4;
 pid /run/nginx.pid;
@@ -105,3 +106,4 @@ http {
 #		proxy      on;
 #	}
 #}
+```
