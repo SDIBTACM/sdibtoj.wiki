@@ -1,4 +1,4 @@
-/etc/nginx/sites-enabled下面online.page：
+/etc/nginx/sites-enabled下面online_judge：
 
 ```
 upstream judgeonline { 
